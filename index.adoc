@@ -1,0 +1,65 @@
+= Technical Writer Portfolio
+Prabhakaran Sathiamurthy
+
+Technical Writer | Technical Illustrator | Team Lead
+
+== Professional Profile
+
+Technical writer and illustrator with a background in mechanical engineering and experience translating complex product information into clear, user-focused documentation. My work spans hardware and software products, with experience across aerospace, automotive, wind energy, quality management, and learning systems.
+
+I collaborate with subject-matter experts, engineers, and product teams to create practical content that helps users understand products, complete tasks, and work safely. My experience includes technical illustration, procedural writing, service documentation, training content, and leading documentation work for sheet metal CAD/CAM products.
+
+== Areas of Expertise
+
+* Technical writing for user, service, and maintenance documentation
+* Technical illustration for parts catalogs and product manuals
+* Procedures, installation guides, safety instructions, and troubleshooting content
+* Quality documentation, training materials, and learning content
+* Documentation team leadership and cross-functional collaboration
+
+== Selected Experience
+
+=== Aerospace | Technical Illustration
+
+Created technical illustrations for aircraft documentation, including Illustrated Parts Catalogs, Aircraft Maintenance Manuals, and Structure Repair Manuals.
+
+* *Project:* Airbus
+* *Tools:* Arbortext Editor, TechDraw
+* https://aircraft.airbus.com/sites/g/files/jlcbta126/files/2025-01/AC_A320_0624.pdf[A320 Aircraft Manual]footnote:sample-doc[Shared solely to illustrate the type of documentation I have worked on; this document was not authored by me.]
+
+=== Automotive | Technical Illustration and Writing
+
+Developed technical illustrations and written content for service manuals, owner's manuals, and parts catalogs. Also wrote procedures and instructions to support users and service professionals.
+
+* *Projects:* Mercedes-Benz, BharatBenz, FUSO
+* *Tool:* Adobe Illustrator
+* https://static.oneweb.mercedes-benz.com/css-oom-assets/en-sa/pdf/mercedes-a-class-saloon-2024-october-v177-mbux-owners-manual-2.pdf[Mercedes-Benz Owner's Manual]footnote:sample-doc[]
+
+=== Wind Energy | Technical Documentation
+
+Created service documentation, safety instructions, and troubleshooting guides for complex wind turbine systems.
+
+* *Project:* Vestas
+* *Standard:* ASD-STE100 (Certified)
+* *Tools:* CCMS, Microsoft Word, PTC Windchill
+* https://docs.wind-watch.org/vestasv90-100_safetymanual.pdf[Service Manual]footnote:sample-doc[]
+
+=== Quality and Learning Systems | Documentation and Training
+
+Produced content for quality management and learning systems, including quality manuals, technical quizzes, and training materials.
+
+* *Project:* Vestas PLM tools
+* *Tools:* Microsoft Word, Articulate Storyline, WalkMe
+
+=== Sheet Metal CAD/CAM | Technical Writing Team Lead
+
+Lead technical writing for sheet metal CAD/CAM products, producing user manuals, installation guides, and release notes.
+
+* *Project:* TRUMPF CAD/CAM products for sheet metal manufacturing
+* *Tools:* GitHub, Visual Studio Code, AsciiDoc
+
+== Contact
+
+Email: mailto:prahan74@gmail.com[prahan74@gmail.com]
+
+LinkedIn: https://www.linkedin.com/in/prabhakaran-sathiamurthy-1394b850[linkedin.com/in/prabhakaran-sathiamurthy-1394b850]
