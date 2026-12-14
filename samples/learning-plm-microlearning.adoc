@@ -1,0 +1,135 @@
+= Microlearning and quality procedure: Change requests in PLM (writing sample)
+Prabhakaran Sathiamurthy
+:lang: en
+:noheader:
+:nofooter:
+:webfonts!:
+:docinfo: shared
+:docinfodir: ../theme
+:imagesdir: images
+
+++++
+<header class="doc-banner"><div class="hero-inner">
+ <a href="../index.html#samples">← Back to portfolio</a>
+ <div class="eyebrow" style="color:#9fd9ea;letter-spacing:.16em;font-size:.8rem;margin-top:1rem;text-transform:uppercase">Writing sample · Learning and quality systems</div>
+ <h1>Change requests in a PLM system: a 10-minute microlearning module</h1>
+ <p>For engineers who are new to product lifecycle management (PLM). The module is paired with an excerpt from the quality procedure it teaches, so training and the quality system say the same thing.</p>
+ <div class="doc-meta">
+  <div><b>Format</b>E-learning + in-app guidance</div>
+  <div><b>Duration</b>10 minutes, 9 screens</div>
+  <div><b>Audience</b>Engineers, new PLM users</div>
+  <div><b>Accessibility</b>WCAG 2.2 AA target</div>
+ </div>
+</div></header>
+++++
+
+== Part 1: Microlearning module
+
+=== Learning objectives
+
+After this module, you can:
+
+. *Explain* the difference between a problem report, a change request and a change order.
+. *Create* a problem report and link the affected part.
+. *Identify* who approves a change request in your organisation.
+. *Find* the status of a change in the PLM system.
+
+=== Course map
+
+[cols="1,3,2,1",options="header"]
+|===
+|Screen |Content |Interaction |Objective
+|1 |Why changes need control: a real cost story |Short video, 45 s |-
+|2 |The three change objects: report, request, order |Click to reveal |1
+|3 |Who does what: requester, change board, implementer |Drag and drop roles |3
+|4 to 6 |Guided practice: create a problem report |Software simulation, "show me" then "try it" |2
+|7 |Scenario: the bracket that does not fit |Single choice with feedback |1, 2
+|8 |Where to see the status |Hotspot on the dashboard |4
+|9 |Summary and knowledge check |4 questions, 80 % to pass |1 to 4
+|===
+
+=== Storyboard excerpt: screen 7
+
+image::learning-screen.svg[E-learning screen with a scenario question and three answer options,width=80%]
+
+[cols="1,4",options="header"]
+|===
+|Element |Content
+|On-screen text |A supplier reports that a bracket does not fit. What do you create first?
+|Narration |Anna from purchasing calls you. The supplier says the new bracket does not fit the frame. You are not yet sure what is wrong. What is your first step in the PLM system?
+|Options |(A) A new revision of the part drawing +
+(B) A problem report that links the part (correct) +
+\(C) An approved change order
+|Feedback, correct |Exactly. A problem report records the issue and links the affected part. The team can then analyse it before anyone changes the design.
+|Feedback, incorrect |Not yet. You do not know the cause, so it is too early to change the drawing or order a change. Start with a problem report.
+|Accessibility |All options work with the keyboard. Narration has captions. The correct answer is not shown by colour alone.
+|===
+
+=== Knowledge check
+
+Try it yourself. Select a question to see the answer.
+
+++++
+<details class="quiz"><summary>1. Which object approves the implementation of a change?</summary><p><b>The change order.</b> A change request asks for a change. The change board approves it, and the change order controls its implementation.</p></details>
+<details class="quiz"><summary>2. You found a problem, but you do not know the cause. What do you create?</summary><p><b>A problem report.</b> It records the facts and links the affected parts, so the team can analyse the cause.</p></details>
+<details class="quiz"><summary>3. Who decides if a change request is approved?</summary><p><b>The change board.</b> It checks the cost, risk and effect on other parts before it approves the request.</p></details>
+<details class="quiz"><summary>4. Where do you see if your change is complete?</summary><p><b>On the change dashboard.</b> The status column shows each change object and its current workflow step.</p></details>
+++++
+
+=== In-app guidance
+
+After the course, a three-step walkthrough in the PLM system supports users at the moment of need.
+
+[cols="1,2,3",options="header"]
+|===
+|Step |Anchor in the user interface |Tooltip text
+|1 |*New* menu |Select *Problem report* to record an issue.
+|2 |*Affected items* tab |Add the part that has the problem. You can add more than one part.
+|3 |*Submit* button |Submit the report. The change coordinator receives a task.
+|===
+
+== Part 2: Quality procedure excerpt
+
+[cols="1,3"]
+|===
+|Document |QP-07 Engineering change control
+|Revision |C, approved 01 Dec 2026
+|Related standard |ISO 9001:2015, clause 8.5.6 Control of changes
+|===
+
+=== Purpose
+
+This procedure describes how the organisation records, evaluates, approves and implements changes to released product data.
+
+=== Scope
+
+This procedure applies to all released parts, assemblies, drawings and documents in the PLM system.
+
+=== Responsibilities
+
+[cols="3,1,1,1,1",options="header"]
+|===
+|Activity |Requester |Change coordinator |Change board |Implementer
+|Create problem report |R/A |I |- |-
+|Analyse and create change request |C |R/A |I |C
+|Approve change request |I |C |R/A |I
+|Implement change order |I |A |I |R
+|Release changed data |I |R/A |I |C
+|===
+
+R = Responsible, A = Accountable, C = Consulted, I = Informed
+
+[.annot]
+--
+*Writer's notes*
+
+* *Objectives drive everything.* Each screen and each quiz question maps to a measurable objective. Nothing stays in the course that does not support one.
+* *Show, try, test.* Learners watch the task, practise it in a simulation, then apply it in a realistic scenario with feedback that explains why.
+* *Feedback teaches.* Incorrect feedback explains the reason, not only "wrong". This is where most learning happens.
+* *One truth.* The course, the in-app tooltips and quality procedure QP-07 use the same terms and the same roles. Auditors and learners see one consistent process.
+* *Accessible by design.* Keyboard operation, captions, sufficient contrast and no information by colour alone, in line with WCAG 2.2 and the European Accessibility Act.
+--
+
+++++
+<p class="disclaimer">Original writing sample by Prabhakaran Sathiamurthy. The organisation, procedure number, people and scenario are fictional. This page is not affiliated with any company or software vendor.</p>
+++++

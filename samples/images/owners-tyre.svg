@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" role="img" aria-labelledby="t d">
+<title id="t">Checking tyre pressure at the valve</title>
+<desc id="d">A road wheel with a pressure gauge pressed onto the tyre valve, and an inset of the tyre pressure label on the driver's door pillar.</desc>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c9d1d9"/></linearGradient>
+<radialGradient id="tyre" cx=".5" cy=".5" r=".5"><stop offset=".6" stop-color="#3a4450"/><stop offset="1" stop-color="#1c232b"/></radialGradient>
+</defs>
+<rect width="820" height="480" fill="#fff"/>
+<g stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round">
+<circle cx="250" cy="250" r="172" fill="url(#tyre)"/>
+<g stroke="#56616d" stroke-width="3"><line x1="420.0" y1="250.0" x2="405.9" y2="256.2"/><line x1="418.5" y1="272.2" x2="403.7" y2="276.5"/><line x1="414.2" y1="294.0" x2="398.9" y2="296.4"/><line x1="407.1" y1="315.1" x2="391.6" y2="315.4"/><line x1="397.2" y1="335.0" x2="381.9" y2="333.3"/><line x1="384.9" y1="353.5" x2="369.9" y2="349.8"/><line x1="370.2" y1="370.2" x2="355.8" y2="364.6"/><line x1="353.5" y1="384.9" x2="339.9" y2="377.5"/><line x1="335.0" y1="397.2" x2="322.5" y2="388.1"/><line x1="315.1" y1="407.1" x2="303.9" y2="396.4"/><line x1="294.0" y1="414.2" x2="284.3" y2="402.2"/><line x1="272.2" y1="418.5" x2="264.2" y2="405.4"/><line x1="250.0" y1="420.0" x2="243.8" y2="405.9"/><line x1="227.8" y1="418.5" x2="223.5" y2="403.7"/><line x1="206.0" y1="414.2" x2="203.6" y2="398.9"/><line x1="184.9" y1="407.1" x2="184.6" y2="391.6"/><line x1="165.0" y1="397.2" x2="166.7" y2="381.9"/><line x1="146.5" y1="384.9" x2="150.2" y2="369.9"/><line x1="129.8" y1="370.2" x2="135.4" y2="355.8"/><line x1="115.1" y1="353.5" x2="122.5" y2="339.9"/><line x1="102.8" y1="335.0" x2="111.9" y2="322.5"/><line x1="92.9" y1="315.1" x2="103.6" y2="303.9"/><line x1="85.8" y1="294.0" x2="97.8" y2="284.3"/><line x1="81.5" y1="272.2" x2="94.6" y2="264.2"/><line x1="80.0" y1="250.0" x2="94.1" y2="243.8"/><line x1="81.5" y1="227.8" x2="96.3" y2="223.5"/><line x1="85.8" y1="206.0" x2="101.1" y2="203.6"/><line x1="92.9" y1="184.9" x2="108.4" y2="184.6"/><line x1="102.8" y1="165.0" x2="118.1" y2="166.7"/><line x1="115.1" y1="146.5" x2="130.1" y2="150.2"/><line x1="129.8" y1="129.8" x2="144.2" y2="135.4"/><line x1="146.5" y1="115.1" x2="160.1" y2="122.5"/><line x1="165.0" y1="102.8" x2="177.5" y2="111.9"/><line x1="184.9" y1="92.9" x2="196.1" y2="103.6"/><line x1="206.0" y1="85.8" x2="215.7" y2="97.8"/><line x1="227.8" y1="81.5" x2="235.8" y2="94.6"/><line x1="250.0" y1="80.0" x2="256.2" y2="94.1"/><line x1="272.2" y1="81.5" x2="276.5" y2="96.3"/><line x1="294.0" y1="85.8" x2="296.4" y2="101.1"/><line x1="315.1" y1="92.9" x2="315.4" y2="108.4"/><line x1="335.0" y1="102.8" x2="333.3" y2="118.1"/><line x1="353.5" y1="115.1" x2="349.8" y2="130.1"/><line x1="370.2" y1="129.8" x2="364.6" y2="144.2"/><line x1="384.9" y1="146.5" x2="377.5" y2="160.1"/><line x1="397.2" y1="165.0" x2="388.1" y2="177.5"/><line x1="407.1" y1="184.9" x2="396.4" y2="196.1"/><line x1="414.2" y1="206.0" x2="402.2" y2="215.7"/><line x1="418.5" y1="227.8" x2="405.4" y2="235.8"/></g>
+<circle cx="250" cy="250" r="118" fill="#2a323b"/>
+<circle cx="250" cy="250" r="108" fill="#e8ecf0"/>
+<circle cx="250" cy="250" r="96" fill="#5d6873"/>
+<path d="M244.9,220.4 L223.5,157.7 A96,96 0 0 1 276.5,157.7 L255.1,220.4 Z" fill="url(#rim)"/><path d="M276.6,236.0 L329.5,196.3 A96,96 0 0 1 345.9,246.7 L279.7,245.7 Z" fill="url(#rim)"/><path d="M271.5,270.9 L325.7,309.0 A96,96 0 0 1 282.8,340.2 L263.3,276.9 Z" fill="url(#rim)"/><path d="M236.7,276.9 L217.2,340.2 A96,96 0 0 1 174.3,309.0 L228.5,270.9 Z" fill="url(#rim)"/><path d="M220.3,245.7 L154.1,246.7 A96,96 0 0 1 170.5,196.3 L223.4,236.0 Z" fill="url(#rim)"/>
+<circle cx="250" cy="250" r="32" fill="url(#rim)"/>
+<circle cx="250" cy="250" r="11" fill="#dfe4ea"/>
+<circle cx="261.8" cy="233.8" r="3.2" fill="#fff"/><circle cx="269.0" cy="256.2" r="3.2" fill="#fff"/><circle cx="250.0" cy="270.0" r="3.2" fill="#fff"/><circle cx="231.0" cy="256.2" r="3.2" fill="#fff"/><circle cx="238.2" cy="233.8" r="3.2" fill="#fff"/>
+</g>
+<!-- valve + gauge -->
+<g transform="translate(311.9,338.5) rotate(55)" stroke="#1a1a1a" stroke-width="1.6">
+<rect x="-4" y="-5" width="22" height="10" fill="#9aa5b1"/>
+<rect x="18" y="-9" width="60" height="18" rx="4" fill="#0a6e8a"/>
+<rect x="78" y="-22" width="52" height="44" rx="8" fill="#f2c06b"/>
+<rect x="86" y="-14" width="36" height="20" rx="3" fill="#0b1f33"/>
+</g>
+<g stroke="#1a1a1a" stroke-width="1.6"><rect x="520" y="70" width="290" height="250" rx="14" fill="#f6f7f9"/>
+<rect x="540" y="90" width="58" height="210" fill="url(#rim)"/>
+<rect x="612" y="118" width="186" height="150" rx="6" fill="#fff"/></g>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#0b1f33">
+<text x="692" y="140" font-size="12" font-weight="700" text-anchor="middle" dx="13">TYRE PRESSURE (cold)</text>
+<line x1="622" y1="150" x2="788" y2="150" stroke="#0b1f33"/>
+<text x="626" y="172" font-size="11">kPa / bar</text><text x="700" y="172" font-size="11" font-weight="700">Front</text><text x="748" y="172" font-size="11" font-weight="700">Rear</text>
+<text x="626" y="196" font-size="11">Normal load</text><text x="700" y="196" font-size="11">250/2.5</text>
+<text x="626" y="220" font-size="11">Full load</text><text x="700" y="220" font-size="11">270/2.7</text>
+<text x="626" y="250" font-size="10" fill="#5b6b7d">Spare: 420/4.2</text>
+<text x="569" y="312" font-size="11" text-anchor="middle" fill="#5b6b7d">B-pillar</text>
+<text x="655" y="345" font-size="12" text-anchor="middle" fill="#5b6b7d">Detail: driver's door opening</text>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0b1f33"><text x="748" y="196">260/2.6</text><text x="748" y="220">300/3.0</text></g>
+<g stroke="#0b1f33" stroke-width="1"><line x1="420" y1="420" x2="317.9" y2="346.5"/><line x1="470" y1="300" x2="371.9" y2="413.5"/><line x1="610" y1="390" x2="660" y2="268"/></g>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<g fill="#fff" stroke="#0b1f33" stroke-width="1.4"><circle cx="420" cy="434" r="15"/><circle cx="484" cy="300" r="15"/><circle cx="604" cy="402" r="15"/></g>
+<text x="420" y="439">A</text><text x="484" y="305">B</text><text x="604" y="407">C</text></g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" role="img" aria-labelledby="t d">
+<title id="t">Microlearning screen: knowledge check</title>
+<desc id="d">A tablet-style e-learning screen showing a progress bar, a scenario question about a change request and three answer options, one marked correct.</desc>
+<rect width="820" height="480" fill="#fff"/>
+<rect x="110" y="30" width="600" height="420" rx="26" fill="#0b1f33"/>
+<rect x="130" y="50" width="560" height="380" rx="12" fill="#f6f7f9"/>
+<rect x="130" y="50" width="560" height="54" rx="12" fill="#12324f"/><rect x="130" y="92" width="560" height="12" fill="#12324f"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="152" y="83" fill="#fff" font-size="16" font-weight="700">Module 3 · Change requests in PLM</text>
+<text x="668" y="83" fill="#9fd9ea" font-size="13" text-anchor="end">Screen 7 / 9</text>
+<rect x="152" y="120" width="516" height="8" rx="4" fill="#dfe4ea"/><rect x="152" y="120" width="400" height="8" rx="4" fill="#0a6e8a"/>
+<text x="152" y="160" fill="#d9902b" font-size="12" font-weight="700" letter-spacing="2">SCENARIO</text>
+<text x="152" y="186" fill="#0b1f33" font-size="17" font-weight="600">A supplier reports that a bracket does not fit.</text>
+<text x="152" y="210" fill="#0b1f33" font-size="17" font-weight="600">What do you create first?</text>
+<g font-size="15">
+<rect x="152" y="232" width="516" height="46" rx="10" fill="#fff" stroke="#dfe4ea"/><circle cx="178" cy="255" r="9" fill="none" stroke="#8a96a3" stroke-width="2"/><text x="198" y="260" fill="#2b3d52">A new revision of the part drawing</text>
+<rect x="152" y="288" width="516" height="46" rx="10" fill="#e9f6ec" stroke="#2e8540" stroke-width="2"/><circle cx="178" cy="311" r="9" fill="#2e8540"/><path d="M173,311 l4,4 l7,-8" stroke="#fff" stroke-width="2.4" fill="none"/><text x="198" y="316" fill="#1d5c2b" font-weight="600">A problem report that links the part</text>
+<rect x="152" y="344" width="516" height="46" rx="10" fill="#fff" stroke="#dfe4ea"/><circle cx="178" cy="367" r="9" fill="none" stroke="#8a96a3" stroke-width="2"/><text x="198" y="372" fill="#2b3d52">An approved change order</text>
+</g>
+<rect x="560" y="400" width="108" height="22" rx="11" fill="#f2c06b"/><text x="614" y="415" font-size="12" font-weight="700" text-anchor="middle" fill="#0b1f33">Continue →</text>
+</g>
+</svg>

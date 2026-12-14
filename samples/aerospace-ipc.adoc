@@ -1,0 +1,92 @@
+= Illustrated Parts Catalog: Door actuator installation (writing sample)
+Prabhakaran Sathiamurthy
+:lang: en
+:noheader:
+:nofooter:
+:webfonts!:
+:docinfo: shared
+:docinfodir: ../theme
+:imagesdir: images
+
+++++
+<header class="doc-banner"><div class="hero-inner">
+ <a href="../index.html#samples">← Back to portfolio</a>
+ <div class="eyebrow" style="color:#9fd9ea;letter-spacing:.16em;font-size:.8rem;margin-top:1rem;text-transform:uppercase">Writing sample · Aerospace · Illustrated Parts Catalog</div>
+ <h1>32-31-41 Figure 1: Door actuator installation, main landing gear</h1>
+ <p>AX-200 regional aircraft (fictional). A catalog figure that lets a mechanic or a stores clerk identify, order and replace the correct part.</p>
+ <div class="doc-meta">
+  <div><b>Document type</b>Illustrated Parts Catalog (IPC)</div>
+  <div><b>Conventions</b>ATA iSpec 2200 style</div>
+  <div><b>Audience</b>Maintenance, planning, stores</div>
+  <div><b>Revision</b>Rev. 03 · 15 Nov 2026</div>
+ </div>
+</div></header>
+++++
+
+== How to use this figure
+
+. Find the part on the illustration and note its item number.
+. Find the same item number in the *FIG-ITEM* column of the parts list.
+. Check the *EFF* code against the aircraft serial number (MSN) in the effectivity table.
+. Order the part number that applies to your aircraft.
+
+NOTE: Indentation in the *NOMENCLATURE* column shows the assembly structure. Each dot is one level down. A part with one dot attaches to the installation. A part with two dots is a detail part of the item above it.
+
+== Illustration
+
+.Sheet 1: door actuator installation, MLG, left side shown (right side opposite)
+image::ipc-actuator.svg[Exploded view of the door actuator installation with numbered callouts,width=100%]
+
+== Parts list
+
+[.ipc]
+[cols="1,2,4,1,1",options="header"]
+|===
+|FIG-ITEM |PART NUMBER |1 2 3 4 5 6 7 NOMENCLATURE |EFF |UNITS PER ASSY
+
+|1 -1 |AX32-3141-001 |ACTUATOR INSTL-MLG DOOR, LH |A |RF
+|  -1A |AX32-3141-002 |ACTUATOR INSTL-MLG DOOR, RH (OPPOSITE OF -1) |A |RF
+|  10 |AX32-3141-110 |.BRACKET-MOUNTING |A |1
+|  20 |AXS1001-5-18 |.BOLT |A |1
+|  30 |AX32-3141-300 |.ACTUATOR ASSY-DOOR (V) VENDOR CODE F0001 |A |1
+|  40 |AX32-3141-310 |..BODY-CYLINDER (NP) |A |1
+|  50 |AX32-3141-320 |..ROD-PISTON (NP) |A |1
+|  60 |AXS2002-10 |..NUT-JAM |A |1
+|  70 |AX32-3141-330 |..END-ROD, PRE SB AX-32-0047 |B |1
+|  70A |AX32-3141-331 |..END-ROD, POST SB AX-32-0047 (INTCHG WITH ITEM 70) |C |1
+|  80 |AXS3003-4 |..FITTING-UNION |A |1
+|  90 |AXS1001-5-22 |.BOLT |A |1
+| 100 |AXS4004-5 |.WASHER |A |1
+| 110 |AXS2005-5 |.NUT-SELF LOCKING |A |1
+| 120 |AXS5006-2-16 |.PIN-COTTER |A |1
+|===
+
+=== Effectivity and abbreviations
+
+[cols="1,4",options="header"]
+|===
+|Code |Meaning
+|A |All aircraft
+|B |MSN 0001 to 0150 before SB AX-32-0047
+|C |MSN 0151 and on, and MSN 0001 to 0150 after SB AX-32-0047
+|INTCHG |Interchangeable: you can install the new part in place of the old part
+|NP |Not procurable: order the next higher assembly
+|RF |Reference: the quantity is shown at the next higher assembly
+|SB |Service Bulletin
+|(V) |Vendor part: order from the vendor code shown
+|===
+
+[.annot]
+--
+*Writer's notes*
+
+* *One callout, one row.* Every callout on the illustration has exactly one row in the parts list, and the numbers follow a fixed order. A mechanic never has to search.
+* *Indenture shows the assembly.* The dots show which parts come with the actuator assembly (item 30) and which are separate hardware. This prevents wrong orders for not procurable (NP) parts.
+* *Effectivity and interchangeability* are part of the data, not a footnote. Item 70A shows how a Service Bulletin changes the part number without a new figure.
+* *Illustration conventions.* Heavy outlines for parts, thin lines for detail, dashed chain lines for centerlines and explode paths. The line art reproduces cleanly in print, on screen and in black and white.
+* *Reusable.* The figure and table follow ATA iSpec 2200 conventions, so the same illustration can move to an S1000D data module with an information control number.
+--
+
+++++
+<p class="disclaimer">Original writing sample by Prabhakaran Sathiamurthy. The aircraft, part numbers, vendor codes and effectivity are fictional. This page is not affiliated with any manufacturer and is not for use in aircraft maintenance.</p>
+++++

@@ -1,0 +1,167 @@
+= Service Manual: Replace the yaw brake pads (writing sample)
+Prabhakaran Sathiamurthy
+:lang: en
+:noheader:
+:nofooter:
+:webfonts!:
+:docinfo: shared
+:docinfodir: ../theme
+:imagesdir: images
+
+++++
+<header class="doc-banner"><div class="hero-inner">
+ <a href="../index.html#samples">← Back to portfolio</a>
+ <div class="eyebrow" style="color:#9fd9ea;letter-spacing:.16em;font-size:.8rem;margin-top:1rem;text-transform:uppercase">Writing sample · Wind energy · Service manual</div>
+ <h1>Task 12-30-05: Replace the yaw brake pads</h1>
+ <p>WT-4.2 MW onshore wind turbine (fictional). A service procedure for technicians who work at height, often in their second language, written in ASD-STE100 Simplified Technical English.</p>
+ <div class="doc-meta">
+  <div><b>Document type</b>Service instruction</div>
+  <div><b>Language</b>ASD-STE100 Issue 9</div>
+  <div><b>Personnel</b>2 certified technicians</div>
+  <div><b>Duration</b>Approximately 4 hours per caliper</div>
+ </div>
+</div></header>
+++++
+
+== Safety
+
+[IMPORTANT,caption=DANGER]
+====
+*Rotating and moving parts*
+
+The nacelle can turn if the yaw system is not locked. This will cause death or serious injury.
+
+* Stop the turbine and lock the rotor before you start the task.
+* Lock out and tag out the yaw system on the main switch board.
+====
+
+[WARNING]
+====
+*Hydraulic fluid under pressure*
+
+Hydraulic fluid under high pressure can go through skin and cause serious injury.
+
+* Release the pressure in the yaw brake circuit before you disconnect a line.
+* Wear safety glasses and chemical-resistant gloves.
+====
+
+[CAUTION]
+====
+*Brake dust*
+
+Brake dust can cause irritation of the lungs and eyes.
+
+* Do not use compressed air to clean the caliper.
+* Use a vacuum cleaner with an H-class filter and wear a dust mask (FFP2 minimum).
+====
+
+== Before you start
+
+=== Conditions
+
+[cols="1,3",options="header"]
+|===
+|Condition |Requirement
+|Turbine |Stopped. Rotor lock engaged.
+|Yaw system |Locked out and tagged out (LOTO) on the main switch board.
+|Wind speed |Less than 15 m/s (10-minute average) at hub height.
+|Hydraulic system |Pressure in the yaw brake circuit is 0 bar.
+|Personnel |Two technicians with valid working-at-height and rescue training.
+|===
+
+=== Tools and spares
+
+[cols="1,3,1",options="header"]
+|===
+|Item |Description |Quantity
+|T-12-007 |Brake pad extraction tool |1
+|T-00-112 |Torque wrench, 40 to 200 N·m |1
+|T-00-301 |Feeler gauge set, 0.05 to 1.00 mm |1
+|SP-12-3005 |Yaw brake pad set (upper and lower pad) |1 set per caliper
+|SP-00-1610 |Bolt, M16 × 60, property class 10.9 (single use) |2 per caliper
+|CM-04 |Thread-locking compound, medium strength |As necessary
+|===
+
+== Procedure
+
+.Yaw brake caliper with the lower brake pad removed. 1: caliper, upper half. 2: caliper, lower half. 3: brake pad. 4: retaining plate. 5: retaining-plate bolts. 6: yaw ring. 7: hydraulic connection. 8: nacelle bedplate.
+image::wind-yaw-brake.svg[Yaw brake caliper on the yaw ring with the retaining plate and lower brake pad removed,width=100%]
+
+=== Remove the brake pad
+
+. Make sure that the pressure gauge on the yaw brake circuit shows 0 bar.
+. Clean the area around the retaining plate (4) with the vacuum cleaner.
+. Remove the two retaining-plate bolts (5).
+. Discard the bolts (5).
+. Remove the retaining plate (4).
+. Install the extraction tool T-12-007 on the brake pad (3).
+. Pull the brake pad (3) out of the caliper lower half (2).
+. Measure the thickness of the friction material on the brake pad (3).
++
+If the thickness is less than 5 mm, replace the brake pads on all calipers. Record the values in the service report.
+
+=== Install the new brake pad
+
+. Examine the yaw ring (6) for cracks, scores and oil contamination.
++
+If you find damage, stop the task and contact technical support.
+. Push the new brake pad (3) into the caliper lower half (2) until it stops.
+. Install the retaining plate (4).
+. Apply thread-locking compound CM-04 to the threads of two new bolts (5).
+. Install the two bolts (5).
+. Tighten the bolts (5) to a torque of 120 N·m.
+. Replace the upper brake pad. Use the same removal and installation steps.
+
+=== Test
+
+. Connect the hydraulic hand pump to the hydraulic connection (7).
+. Apply pressure to the yaw brake circuit.
+. Make sure that the pressure is 160 bar ±5 bar.
+. Examine the hydraulic connection (7) for leaks.
+. Release the pressure.
+. Disconnect the hand pump.
+. Measure the clearance between the brake pad and the yaw ring with the feeler gauge.
++
+The clearance must be 0.2 mm to 0.5 mm.
+. Remove the lockout from the yaw system.
+. Turn the nacelle 10 degrees clockwise and then 10 degrees counterclockwise.
+. Make sure that the brake holds the nacelle when the yaw motors stop.
+
+== Troubleshooting
+
+[cols="2,2,3",options="header"]
+|===
+|Symptom |Possible cause |Remedy
+|Brake makes a loud noise during yaw |Pad not fully in position |Remove the retaining plate. Push the pad in until it stops.
+|Pressure decreases during the test |Leak at the hydraulic connection |Tighten the connection. Do the pressure test again.
+|Clearance more than 0.5 mm |Piston does not retract correctly |Replace the caliper seals. Refer to task 12-30-08.
+|===
+
+== Simplified Technical English in action
+
+The left column shows typical engineering text. The right column shows the same information in ASD-STE100.
+
+[cols="1,1",options="header"]
+|===
+|Before |After (ASD-STE100)
+|Prior to commencing work, ensure that the hydraulic system has been fully depressurized, as residual pressure may result in serious injury.
+|Release the pressure in the hydraulic system before you start the task. Pressure in the system can cause serious injury.
+|The bolts should be torqued to 120 Nm after application of Loctite.
+|Apply thread-locking compound CM-04 to the threads. Tighten the bolts to a torque of 120 N·m.
+|Check pad wear and replace if necessary.
+|Measure the thickness of the friction material. If the thickness is less than 5 mm, replace the brake pads.
+|===
+
+[.annot]
+--
+*Writer's notes*
+
+* *ASD-STE100 rules applied.* One instruction per sentence, imperative verbs, active voice and approved words only. Procedural sentences have a maximum of 20 words.
+* *Hazard levels are consistent.* DANGER, WARNING and CAUTION follow ANSI Z535.6 and ISO 3864-2. Each message names the hazard, its consequence and how to avoid it.
+* *Measurable acceptance criteria.* "Check pad wear" becomes a thickness limit, a torque value and a clearance range. The technician makes the same decision every time.
+* *Ready for digital delivery.* The task is a self-contained topic in a CCMS. It can be reused in other manuals and published to a tablet in the nacelle, in line with the digital instructions allowed by the EU Machinery Regulation (EU) 2023/1230.
+--
+
+++++
+<p class="disclaimer">Original writing sample by Prabhakaran Sathiamurthy. The turbine, task numbers, tools, part numbers and all technical values are fictional. This page is not affiliated with any turbine manufacturer and is not for use on real equipment.</p>
+++++

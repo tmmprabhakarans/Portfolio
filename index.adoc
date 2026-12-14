@@ -1,65 +1,207 @@
-= Technical Writer Portfolio
+= Prabhakaran Sathiamurthy | Technical Communication Portfolio
 Prabhakaran Sathiamurthy
+:description: Technical communication, technical illustration and documentation leadership across aerospace, automotive, wind energy, learning systems and sheet metal CAD/CAM.
+:lang: en
+:noheader:
+:nofooter:
+:webfonts!:
+:docinfo: shared
+:docinfodir: theme
+:imagesdir: samples/images
 
-Technical Writer | Technical Illustrator | Team Lead
+++++
+<header class="hero" role="banner">
+ <div class="hero-inner">
+  <div class="eyebrow">Safety first · Technical Communication · Technical Illustration · Documentation Leadership</div>
+  <h1>I make complex machines <span>safe, clear and usable.</span></h1>
+  <p class="tagline">Aircraft parts catalogs. Automobile service manuals. Wind turbine maintenance manuals. Sheet metal CAD/CAM user guides. I turn engineering knowledge into documentation that keeps people safe.</p>
+  <div class="cta">
+   <a class="btn btn-primary" href="#samples">Explore writing samples</a>
+   <a class="btn btn-ghost" href="#safety">My safety culture</a>
+   <a class="btn btn-ghost" href="#experience">See my experience</a>
+   <a class="btn btn-ghost" href="#contact">Get in touch</a>
+  </div>
+  <div class="stats">
+   <div class="stat stat-safety"><b>Safety first</b><small>Every document starts with the risks to people</small></div>
+   <div class="stat"><b>5 industries</b><small>Aerospace, automotive, wind energy, learning systems, sheet metal CAD/CAM</small></div>
+   <div class="stat"><b>ASD-STE100</b><small>Certified in Simplified Technical English</small></div>
+   <div class="stat"><b>Writer + illustrator</b><small>Words and visuals from one source</small></div>
+   <div class="stat"><b>Team lead</b><small>Docs-as-code documentation for sheet metal CAD/CAM</small></div>
+  </div>
+ </div>
+</header>
+++++
 
-== Professional Profile
+[[profile]]
+== Profile
 
-Technical writer and illustrator with a background in mechanical engineering and experience translating complex product information into clear, user-focused documentation. My work spans hardware and software products, with experience across aerospace, automotive, wind energy, quality management, and learning systems.
+[.lead]
+I am a technical writer and technical illustrator with a background in mechanical engineering. For me, safety comes first. I translate complex product information into clear, user-focused documentation that helps people work safely with hardware and software products.
 
-I collaborate with subject-matter experts, engineers, and product teams to create practical content that helps users understand products, complete tasks, and work safely. My experience includes technical illustration, procedural writing, service documentation, training content, and leading documentation work for sheet metal CAD/CAM products.
+I work closely with subject-matter experts, engineers and product teams. Together we create content that helps people understand a product, complete a task and work safely. My experience covers technical illustration, procedural writing, service documentation and training content. Today I lead the documentation team for sheet metal CAD/CAM products, where documentation is written, reviewed, translated and published as code.
 
-== Areas of Expertise
+++++
+<blockquote class="manifesto">Safety is not a chapter in the manual. It is the culture behind every page.<cite>My working principle</cite></blockquote>
+++++
 
-* Technical writing for user, service, and maintenance documentation
-* Technical illustration for parts catalogs and product manuals
-* Procedures, installation guides, safety instructions, and troubleshooting content
-* Quality documentation, training materials, and learning content
-* Documentation team leadership and cross-functional collaboration
+[[safety]]
+== Safety first: a culture, not a chapter
 
-== Selected Experience
+[.lead]
+Every manual I write protects someone: a technician in a nacelle, a mechanic under an aircraft, a driver on the road or an operator at a laser cutting machine. That is why safety guides each decision, from the first interview with an engineer to the last translation check.
 
-=== Aerospace | Technical Illustration
+++++
+<div class="safety-band">
+ <div class="grid grid-2">
+  <div class="card"><div class="icon">01</div><h4>Safety by design</h4><p>I start with the hazards. Together with engineers, I use the risk assessment to decide which residual risks the user must know about, and where in the task they need that information.</p></div>
+  <div class="card"><div class="icon">02</div><h4>Clear hazard messages</h4><p>Each warning names the hazard, the consequence and how to avoid it, with the correct signal word. DANGER, WARNING and CAUTION are only for risks to people, so users learn to trust them.</p></div>
+  <div class="card"><div class="icon">03</div><h4>Understood by everyone</h4><p>I write safety information in ASD-STE100 Simplified Technical English and support it with pictograms and illustrations. A technician understands it in a second language, under stress, at height.</p></div>
+  <div class="card"><div class="icon">04</div><h4>Safety in the team</h4><p>In my team, anyone can stop a publication when safety information is unclear. Experts review every safety message, and translations of safety content always get a human check.</p></div>
+ </div>
+</div>
+++++
 
-Created technical illustrations for aircraft documentation, including Illustrated Parts Catalogs, Aircraft Maintenance Manuals, and Structure Repair Manuals.
+[[value]]
+== What I bring
 
-* *Project:* Airbus
-* *Tools:* Arbortext Editor, TechDraw
-* https://aircraft.airbus.com/sites/g/files/jlcbta126/files/2025-01/AC_A320_0624.pdf[A320 Aircraft Manual]footnote:sample-doc[Shared solely to illustrate the type of documentation I have worked on; this document was not authored by me.]
+++++
+<div class="grid grid-2">
+ <div class="card"><div class="icon">⚠</div><h4>Safety first</h4><p>I write safety instructions, warnings and procedures in Simplified Technical English, so that every user understands them, also in their second language.</p></div>
+ <div class="card"><div class="icon">◎</div><h4>Engineering understanding</h4><p>My mechanical engineering background lets me ask experts the right questions, read drawings and CAD data, and explain how a system really works.</p></div>
+ <div class="card"><div class="icon">✎</div><h4>Words and pictures together</h4><p>As a writer and illustrator, I decide early what the text says and what the picture shows. This makes manuals shorter and easier to translate.</p></div>
+ <div class="card"><div class="icon">⇄</div><h4>Documentation at scale</h4><p>With docs as code, terminology management and machine translation, my team publishes accurate content in many languages for every release.</p></div>
+</div>
+++++
 
-=== Automotive | Technical Illustration and Writing
+[[expertise]]
+== Areas of expertise
 
-Developed technical illustrations and written content for service manuals, owner's manuals, and parts catalogs. Also wrote procedures and instructions to support users and service professionals.
+++++
+<div class="grid grid-3">
+ <div class="card"><h4>Safety information</h4><p>Safety instructions, hazard warnings and step-by-step procedures for high-risk tasks.</p></div>
+ <div class="card"><h4>Technical writing</h4><p>User, service and maintenance documentation. Installation guides, release notes and troubleshooting content.</p></div>
+ <div class="card"><h4>Technical illustration</h4><p>Exploded views and line art for illustrated parts catalogs, maintenance manuals and owner's manuals.</p></div>
+ <div class="card"><h4>Translation and terminology</h4><p>Technical translation, terminology management and machine translation workflows with the DeepL API.</p></div>
+ <div class="card"><h4>Learning and quality content</h4><p>Quality manuals, e-learning, technical quizzes and in-app guidance for business tools.</p></div>
+ <div class="card"><h4>Team leadership</h4><p>Leading a documentation team, planning releases and building cross-functional collaboration with engineering and product.</p></div>
+</div>
+++++
 
-* *Projects:* Mercedes-Benz, BharatBenz, FUSO
-* *Tool:* Adobe Illustrator
-* https://static.oneweb.mercedes-benz.com/css-oom-assets/en-sa/pdf/mercedes-a-class-saloon-2024-october-v177-mbux-owners-manual-2.pdf[Mercedes-Benz Owner's Manual]footnote:sample-doc[]
+[[experience]]
+== Selected experience
 
-=== Wind Energy | Technical Documentation
+Most recent first.
 
-Created service documentation, safety instructions, and troubleshooting guides for complex wind turbine systems.
+++++
+<div class="timeline">
 
-* *Project:* Vestas
-* *Standard:* ASD-STE100 (Certified)
-* *Tools:* CCMS, Microsoft Word, PTC Windchill
-* https://docs.wind-watch.org/vestasv90-100_safetymanual.pdf[Service Manual]footnote:sample-doc[]
+ <div class="tl-item"><div class="card">
+  <div class="tl-head"><h3>Technical Writing Team Lead</h3><span class="tl-sector">Sheet metal CAD/CAM · Current role</span></div>
+  <p>I lead technical writing for sheet metal CAD/CAM software. My team produces user manuals, installation guides and release notes, and publishes them with a docs-as-code workflow.</p>
+  <ul>
+   <li><b>Organisation:</b> TRUMPF, sheet metal CAD/CAM products</li>
+   <li><b>Methods:</b> Docs as code, AsciiDoc, Markdown</li>
+  </ul>
+  <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Visual Studio Code</span><span class="chip">AsciiDoc</span><span class="chip">DeepL API</span><span class="chip">SharePoint</span><span class="chip">Azure DevOps</span>
+  <div class="tl-links"><a href="samples/cadcam-docs-as-code.html">Writing sample: user guide topic, release notes and source →</a></div>
+ </div></div>
 
-=== Quality and Learning Systems | Documentation and Training
+ <div class="tl-item"><div class="card">
+  <div class="tl-head"><h3>Documentation and Training</h3><span class="tl-sector">Quality and learning systems</span></div>
+  <p>I produced content for quality management and learning systems, including quality manuals, technical quizzes and training materials for product lifecycle management (PLM) tools.</p>
+  <ul><li><b>Project:</b> Vestas PLM tools</li></ul>
+  <span class="chip">Microsoft Word</span><span class="chip">Articulate Storyline</span><span class="chip">WalkMe</span><span class="chip">PowerPoint</span>
+  <div class="tl-links"><a href="samples/learning-plm-microlearning.html">Writing sample: microlearning module and quality procedure →</a></div>
+ </div></div>
 
-Produced content for quality management and learning systems, including quality manuals, technical quizzes, and training materials.
+ <div class="tl-item"><div class="card">
+  <div class="tl-head"><h3>Technical Documentation</h3><span class="tl-sector">Wind energy</span></div>
+  <p>I created service documentation, safety instructions and troubleshooting guides for complex wind turbine systems, written in Simplified Technical English and managed in a component content management system (CCMS).</p>
+  <ul>
+   <li><b>Project:</b> Vestas</li>
+   <li><b>Standard:</b> ASD-STE100 Simplified Technical English (certified)</li>
+   <li><b>Methods:</b> Component content management (CCMS)</li>
+  </ul>
+  <span class="chip">Arbortext Editor</span><span class="chip">Microsoft Word</span><span class="chip">PTC Windchill</span><span class="chip">SAP DMS</span><span class="chip">AutoCAD</span>
+  <div class="tl-links"><a href="samples/wind-service-procedure.html">Writing sample: service procedure in ASD-STE100 →</a><a href="https://docs.wind-watch.org/vestasv90-100_safetymanual.pdf">Public reference: turbine safety manual*</a></div>
+ </div></div>
 
-* *Project:* Vestas PLM tools
-* *Tools:* Microsoft Word, Articulate Storyline, WalkMe
+ <div class="tl-item"><div class="card">
+  <div class="tl-head"><h3>Technical Illustration and Writing</h3><span class="tl-sector">Automotive</span></div>
+  <p>I developed technical illustrations and written content for service manuals, owner's manuals and parts catalogs. I also wrote procedures and instructions for drivers and service professionals.</p>
+  <ul><li><b>Projects:</b> Mercedes-Benz, BharatBenz, FUSO</li></ul>
+  <span class="chip">Adobe Illustrator</span>
+  <div class="tl-links"><a href="samples/automotive-owners-manual.html">Writing sample: owner's manual topic →</a><a href="https://static.oneweb.mercedes-benz.com/css-oom-assets/en-sa/pdf/mercedes-a-class-saloon-2024-october-v177-mbux-owners-manual-2.pdf">Public reference: owner's manual*</a></div>
+ </div></div>
 
-=== Sheet Metal CAD/CAM | Technical Writing Team Lead
+ <div class="tl-item"><div class="card">
+  <div class="tl-head"><h3>Technical Illustration</h3><span class="tl-sector">Aerospace</span></div>
+  <p>I created technical illustrations for aircraft documentation, including Illustrated Parts Catalogs, Aircraft Maintenance Manuals and Structure Repair Manuals.</p>
+  <ul><li><b>Project:</b> Airbus</li></ul>
+  <span class="chip">Arbortext IsoDraw</span><span class="chip">TechDraw</span><span class="chip">ProductView</span><span class="chip">SAP</span><span class="chip">TDUMS</span><span class="chip">Airbus Supply</span><span class="chip">Zamiz</span>
+  <div class="tl-links"><a href="samples/aerospace-ipc.html">Writing sample: illustrated parts catalog figure →</a><a href="https://aircraft.airbus.com/sites/g/files/jlcbta126/files/2025-01/AC_A320_0624.pdf">Public reference: A320 aircraft manual*</a></div>
+ </div></div>
 
-Lead technical writing for sheet metal CAD/CAM products, producing user manuals, installation guides, and release notes.
+</div>
+++++
 
-* *Project:* TRUMPF CAD/CAM products for sheet metal manufacturing
-* *Tools:* GitHub, Visual Studio Code, AsciiDoc
+[.small]
+_* Public reference documents show the type of documentation I worked on. I did not author these specific documents._
 
+[[samples]]
+== Writing samples
+
+Every sample below is original work that I wrote and illustrated for this portfolio. The products are fictional, so that I can show my methods without sharing confidential customer content. Each sample includes writer's notes that explain the decisions behind the page.
+
+++++
+<div class="grid grid-3">
+ <a class="card sample-card" href="samples/aerospace-ipc.html"><div class="thumb"><img src="samples/images/ipc-actuator.svg" alt=""></div><div class="body"><span class="chip warm">Aerospace</span><h4>Illustrated parts catalog figure</h4><p>Exploded view and parts list for a landing gear door actuator, with indenture levels and effectivity.</p><div class="more">Open sample →</div></div></a>
+ <a class="card sample-card" href="samples/automotive-owners-manual.html"><div class="thumb"><img src="samples/images/owners-tyre.svg" alt=""></div><div class="body"><span class="chip warm">Automotive</span><h4>Owner's manual topic</h4><p>Checking tyre pressure: a task topic with safety messages, results and troubleshooting.</p><div class="more">Open sample →</div></div></a>
+ <a class="card sample-card" href="samples/wind-service-procedure.html"><div class="thumb"><img src="samples/images/wind-yaw-brake.svg" alt=""></div><div class="body"><span class="chip warm">Wind energy</span><h4>Service procedure in ASD-STE100</h4><p>Replacing yaw brake pads, with hazard messages, preconditions, torque values and a before/after STE comparison.</p><div class="more">Open sample →</div></div></a>
+ <a class="card sample-card" href="samples/learning-plm-microlearning.html"><div class="thumb"><img src="samples/images/learning-screen.svg" alt=""></div><div class="body"><span class="chip warm">Learning and quality</span><h4>Microlearning and quality procedure</h4><p>Learning objectives, storyboard, an interactive knowledge check and a document control procedure.</p><div class="more">Open sample →</div></div></a>
+ <a class="card sample-card" href="samples/cadcam-docs-as-code.html"><div class="thumb"><img src="samples/images/cadcam-nesting.svg" alt=""></div><div class="body"><span class="chip warm">Sheet metal CAD/CAM</span><h4>Docs as code: topic, release notes, source</h4><p>A user guide topic, release notes and the AsciiDoc source and pipeline behind them.</p><div class="more">Open sample →</div></div></a>
+ <a class="card sample-card" href="#approach"><div class="thumb"><img src="samples/images/docs-pipeline.svg" alt=""></div><div class="body"><span class="chip warm">Method</span><h4>How I work</h4><p>Six steps from audience analysis to publishing in many languages.</p><div class="more">Read my approach →</div></div></a>
+</div>
+++++
+
+[[approach]]
+== How I work
+
+++++
+<div class="steps">
+ <div class="step"><b>Understand</b><small>Analyse users, tasks, hazards and the context of use.</small></div>
+ <div class="step"><b>Structure</b><small>Plan topics by type: concept, task and reference.</small></div>
+ <div class="step"><b>Write</b><small>Write minimal, task-based text in controlled language.</small></div>
+ <div class="step"><b>Visualise</b><small>Show with illustrations what words cannot explain fast.</small></div>
+ <div class="step"><b>Validate</b><small>Check every safety message with experts. Test with real users.</small></div>
+ <div class="step"><b>Localise and maintain</b><small>Translate with termbases and update each release.</small></div>
+</div>
+++++
+
+=== Standards and frameworks
+
+In my projects I have worked with these standards and methods:
+
+++++
+<p><span class="chip">ASD-STE100 Simplified Technical English (certified)</span><span class="chip">Component content management (CCMS)</span><span class="chip">Docs as code</span><span class="chip">AsciiDoc and Markdown</span></p>
+++++
+
+My writing samples also follow these international standards and regulations for information for use:
+
+++++
+<p><span class="chip warm">IEC/IEEE 82079-1 Information for use</span><span class="chip warm">ISO 3864-2 and ANSI Z535.6 safety messages</span><span class="chip warm">ATA iSpec 2200 parts catalog conventions</span><span class="chip warm">EU Machinery Regulation 2023/1230</span><span class="chip warm">ISO 18587 machine translation post-editing</span><span class="chip warm">WCAG 2.2 accessibility</span></p>
+++++
+
+[[contact]]
 == Contact
 
-Email: mailto:prahan74@gmail.com[prahan74@gmail.com]
-
-LinkedIn: https://www.linkedin.com/in/prabhakaran-sathiamurthy-1394b850[linkedin.com/in/prabhakaran-sathiamurthy-1394b850]
+++++
+<div class="contact">
+ <div><h3>Let's make your product easier to understand.</h3><p>I am happy to talk about documentation, illustration and docs-as-code projects.</p></div>
+ <div class="cta" style="margin:0">
+  <a class="btn btn-primary" href="mailto:prahan74@gmail.com">prahan74@gmail.com</a>
+  <a class="btn btn-ghost" href="https://www.linkedin.com/in/prabhakaran-sathiamurthy-1394b850">LinkedIn profile</a>
+ </div>
+</div>
+<p class="site-foot">Written in AsciiDoc and built with Asciidoctor: this portfolio is itself docs as code.<br>No cookies, no tracking, no third-party fonts. All writing samples use fictional products and data.</p>
+++++

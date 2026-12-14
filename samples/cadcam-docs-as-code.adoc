@@ -1,0 +1,160 @@
+= Docs as code: SheetFlow CAM user guide and release notes (writing sample)
+Prabhakaran Sathiamurthy
+:lang: en
+:noheader:
+:nofooter:
+:webfonts!:
+:docinfo: shared
+:docinfodir: ../theme
+:imagesdir: images
+:experimental:
+
+++++
+<header class="doc-banner"><div class="hero-inner">
+ <a href="../index.html#samples">← Back to portfolio</a>
+ <div class="eyebrow" style="color:#9fd9ea;letter-spacing:.16em;font-size:.8rem;margin-top:1rem;text-transform:uppercase">Writing sample · Sheet metal CAD/CAM software</div>
+ <h1>SheetFlow CAM 4.2: user guide topic, release notes and the source behind them</h1>
+ <p>SheetFlow CAM is a fictional sheet metal CAD/CAM application for laser and punch machines. This sample shows three outputs that come from one Git repository: a task topic, release notes and the AsciiDoc source.</p>
+ <div class="doc-meta">
+  <div><b>Document types</b>User guide · release notes</div>
+  <div><b>Method</b>Docs as code, AsciiDoc</div>
+  <div><b>Audience</b>CAM programmers, IT administrators</div>
+  <div><b>Languages</b>Source EN, 9 target languages</div>
+ </div>
+</div></header>
+++++
+
+== Part 1: User guide topic
+
+=== Nest parts automatically
+
+Automatic nesting places the parts of a job on one or more sheets, so that you use as much material as possible. SheetFlow CAM calculates the part positions and shows the material utilisation for each sheet.
+
+*Requirements:*
+
+* The job contains at least one part with a quantity.
+* A sheet format and material are assigned to the job.
+
+//-
+
+. In the job list, select the job.
+. Select menu:Nesting[Automatic nesting].
++
+The *Automatic nesting* dialog opens.
+. Under *Strategy*, select one of the options:
++
+[horizontal]
+*Best utilisation*:: Uses the least material. The calculation takes longer.
+*Fast*:: Calculates a good result in a few seconds. Use this option for a first check.
+. Optional: To nest L-shaped parts into each other, select *Allow part rotation 180°*.
+. Select btn:[Start nesting].
++
+SheetFlow CAM nests the parts and shows the result. The status bar shows the utilisation for each sheet.
+
+*Result:* The parts are nested. You can now create the machine program.
+
+.Nesting result: interlocked L-shaped parts and the remnant (hatched) on the right
+image::cadcam-nesting.svg[Sheet with brackets, L-shaped parts, discs and a base plate nested together; the remnant is hatched,width=100%]
+
+TIP: To keep the remnant as one usable piece, select *Remnant on one side* in the *Strategy* settings. You can store the remnant in the material stock for a later job.
+
+*Related topics:* Create a machine program · Manage remnant sheets · Nesting strategies explained
+
+== Part 2: Release notes
+
+=== SheetFlow CAM 4.2, released 2 December 2026
+
+==== New features
+
+* *Remnant on one side.* Automatic nesting can now keep the remnant as one rectangular piece. You can store it in the material stock and use it in a later job.
+* *Common-cut nesting for laser machines.* Parts with straight edges can share one cut. This reduces cutting time by up to 20 %, depending on the job.
+
+==== Improvements
+
+* Automatic nesting is faster for jobs with more than 500 parts.
+* The *Material* dialog now shows the stock quantity of each sheet format.
+
+==== Fixed issues
+
+[cols="1,4",options="header"]
+|===
+|ID |Description
+|SF-4817 |The utilisation value in the status bar was not updated after you deleted a part from a sheet.
+|SF-4790 |Exported DXF files contained a wrong unit when the job used inches.
+|SF-4752 |The program did not show an error when the sheet thickness was not available for the machine.
+|===
+
+==== Known issues
+
+* With common-cut nesting, parts with a microjoint are not nested together. *Workaround:* Remove the microjoints before nesting and add them again after nesting.
+
+==== Before you upgrade
+
+IMPORTANT: SheetFlow CAM 4.2 requires database version 12 or later. Back up your database before you install the update. Older versions of SheetFlow CAM cannot open jobs that you save with version 4.2.
+
+== Part 3: Behind the page
+
+=== The AsciiDoc source
+
+This is a shortened excerpt of the source for the topic in part 1. Variables, reusable snippets and conditions keep one source correct for every product edition and language.
+
+[source,asciidoc]
+-----
+:page-topic-type: task
+:product: SheetFlow CAM
+
+= Nest parts automatically
+
+Automatic nesting places the parts of a job on one or more sheets,
+so that you use as much material as possible.
+
+\include::partial$requirements-job-with-sheet.adoc[]
+
+. In the job list, select the job.
+. Select menu:Nesting[Automatic nesting].
+. Under *Strategy*, select one of the options.
+\ifdef::edition-pro[]
+. Optional: To nest L-shaped parts into each other,
+  select *Allow part rotation 180°*.
+\endif::[]
+. Select btn:[Start nesting].
+-----
+
+=== Repository structure
+
+[source,text]
+-----
+docs/
+├── antora.yml                  # component and version
+├── modules/
+│   ├── user-guide/pages/       # task, concept and reference topics
+│   ├── release-notes/pages/    # one page per release
+│   └── ROOT/partials/          # reusable snippets
+├── terminology/termbase.tbx    # approved terms, used by translation
+└── .pipeline/build.yml         # build, check, translate, publish
+-----
+
+=== The publishing pipeline
+
+image::docs-pipeline.svg[Docs-as-code pipeline with five stages: write, review, build, translate, publish,width=100%]
+
+. *Write.* Writers create topics in Visual Studio Code, in a branch for each feature.
+. *Review.* A pull request starts a review by a developer and a second writer. The developer checks technical accuracy. The writer checks style and terminology.
+. *Build.* The pipeline builds HTML and PDF, and checks links, images and style rules. A failed check stops the merge.
+. *Translate.* Changed text goes to the DeepL API with the project glossary. A linguist post-edits the result, following ISO 18587.
+. *Publish.* Each release has its own version of the documentation in all languages, at the same time as the software.
+
+[.annot]
+--
+*Writer's notes*
+
+* *Documentation is part of the product.* Docs live in Git next to the code, use the same reviews and ship on the same day as the software.
+* *Topic types keep pages focused.* A task topic only tells users how to do one thing. Concepts and reference data live in their own topics and are linked.
+* *Release notes speak about the user, not the code.* Each item says what changed for the user and why it matters. Breaking changes come first in "Before you upgrade".
+* *Reuse reduces translation cost.* Partials and variables mean that one sentence is translated once and used everywhere.
+* *Automation protects quality.* Style and link checks run on every pull request, so reviewers can focus on content.
+--
+
+++++
+<p class="disclaimer">Original writing sample by Prabhakaran Sathiamurthy. SheetFlow CAM, its features, issue IDs and release dates are fictional. This page is not affiliated with any software vendor or machine manufacturer.</p>
+++++

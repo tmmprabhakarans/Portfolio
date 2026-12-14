@@ -1,0 +1,115 @@
+= Owner's Manual: Checking tyre pressure (writing sample)
+Prabhakaran Sathiamurthy
+:lang: en
+:noheader:
+:nofooter:
+:webfonts!:
+:docinfo: shared
+:docinfodir: ../theme
+:imagesdir: images
+:experimental:
+
+++++
+<header class="doc-banner"><div class="hero-inner">
+ <a href="../index.html#samples">← Back to portfolio</a>
+ <div class="eyebrow" style="color:#9fd9ea;letter-spacing:.16em;font-size:.8rem;margin-top:1rem;text-transform:uppercase">Writing sample · Automotive · Owner's manual</div>
+ <h1>Wheels and tyres: Checking and adjusting the tyre pressure</h1>
+ <p>Aurora E7 electric saloon (fictional). A task topic for drivers: short, safe and easy to follow at a petrol station forecourt or at home.</p>
+ <div class="doc-meta">
+  <div><b>Document type</b>Owner's manual, task topic</div>
+  <div><b>Standards</b>IEC/IEEE 82079-1 · ISO 3864-2</div>
+  <div><b>Audience</b>Drivers, no technical training</div>
+  <div><b>Market</b>EU, UK English, SI units</div>
+ </div>
+</div></header>
+++++
+
+[WARNING]
+====
+*Risk of accident from incorrect tyre pressure*
+
+A tyre with too little pressure can overheat and fail suddenly. You can lose control of the vehicle.
+
+* Check the tyre pressure at least once a month and before a long journey.
+* Do not drive with a tyre that is visibly flat or damaged.
+====
+
+== When to check the tyre pressure
+
+* At least once a month
+* Before a long journey or when the vehicle is fully loaded
+* When the multimedia display shows *Check tyre pressure*
+* After a large change in outdoor temperature, for example in autumn
+
+== Where to find the correct values
+
+You find the correct tyre pressure on the label on the driver's door pillar \(C). The values apply to cold tyres.
+
+.Checking the tyre pressure at the valve. A: valve cap. B: tyre pressure gauge. C: tyre pressure label on the B-pillar.
+image::owners-tyre.svg[Wheel with a pressure gauge on the valve and the tyre pressure label on the door pillar,width=100%]
+
+.Tyre pressure for cold tyres (example values)
+[cols="2,1,1",options="header"]
+|===
+|Load |Front axle |Rear axle
+|Normal load, up to 3 persons |250 kPa (2.5 bar) |260 kPa (2.6 bar)
+|Full load or towing |270 kPa (2.7 bar) |300 kPa (3.0 bar)
+|===
+
+== Checking and adjusting the tyre pressure
+
+*You need:* a tyre pressure gauge (B). Most petrol stations have one in the air pump.
+
+*Requirements:*
+
+* The vehicle is parked on level ground and switched off.
+* The tyres are cold: the vehicle has been parked for at least three hours, or driven less than 2 km.
+
+//-
+
+. Unscrew the valve cap (A) from the tyre valve.
+. Press the tyre pressure gauge (B) firmly and straight onto the valve.
++
+The gauge shows the current tyre pressure. A short hiss of air is normal.
+. Compare the value with the tyre pressure label \(C).
+. If the pressure is too low, add air until the gauge shows the correct value.
+. If the pressure is too high, press the gauge briefly to release air. Then measure again.
+. Screw the valve cap (A) back on firmly by hand.
+. Repeat these steps for all four tyres.
+. On the multimedia display, select menu:Vehicle[Tyres > Save tyre pressures].
++
+The tyre pressure monitoring system now uses the new values. After a few minutes of driving, the display shows the pressure of each tyre.
+
+*Result:* All tyres have the correct pressure for your load.
+
+NOTE: *Damage to the valve.* Always refit the valve cap. Without the cap, dirt and moisture can enter the valve and air can escape slowly.
+
+TIP: *Range and the environment.* The correct tyre pressure reduces rolling resistance. This saves energy, increases the driving range and makes the tyres last longer.
+
+== If something does not work as expected
+
+[cols="2,3",options="header"]
+|===
+|Problem |What to do
+|The message *Check tyre pressure* stays on after you adjust the pressure.
+|Save the tyre pressures again with menu:Vehicle[Tyres > Save tyre pressures]. Then drive for at least 10 minutes above 25 km/h.
+|One tyre loses pressure again within a few days.
+|The tyre or valve can be damaged. Have the tyre checked at a qualified workshop.
+|The gauge shows no value.
+|Press the gauge straighter and more firmly onto the valve.
+|===
+
+[.annot]
+--
+*Writer's notes*
+
+* *Safety message anatomy.* The warning follows ISO 3864-2 and ANSI Z535.6: signal word, type of hazard, consequence, and how to avoid it. It comes before the task, not in the middle of it.
+* *One action per step.* Each step starts with a verb. Results stay separate from actions, so the driver knows what to expect and when the task is complete.
+* *Pictures carry location.* Letters A to C link text and illustration without language, so the illustration needs no translation.
+* *Built for translation.* UK English for EU markets, SI units with bar in brackets, no idioms and consistent UI labels. Translators and machine translation get the same term each time.
+* *Property damage is a note, not a warning.* Signal words are only for risks to people, so drivers learn to trust them.
+--
+
+++++
+<p class="disclaimer">Original writing sample by Prabhakaran Sathiamurthy. The vehicle, values and menu names are fictional. This page is not affiliated with any vehicle manufacturer. Always use the values in your own vehicle's documentation.</p>
+++++
